@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="main-nav flex">
+
+            <a href="index.html" class="logo"><img src="graduation-hat_17780922.png" alt="logo"></a>
+
+            <div class="nav-link">
+                <!-- <ul class="flex">
+                    <li><a href="index.html" class="hover-link">Home</a></li>
+                    <li><a href="courses.html" class="hover-link">Courses</a></li>
+                    <li><a href="feedback.html" class="hover-link">Feedback</a></li>
+                    <li><a href="dashboard.html" class="hover-link">Dashboard</a></li>
+                    <li><a href="login.html" class="hover-link">Login</a></li>
+                </ul> -->
+            </div>
+        </div>
+    </nav>
+
+    <div class="form-container login-container flex">
+
+        <img src="login-lock.svg" alt="login">
+
+        <!-- Login form: submitting it opens the dashboard page -->
+        <form class="right login-form flex" action="index.html">
+            <h1 class="form-heading">Login</h1>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="password" placeholder="Password" required>
+
+            <label class="form-label">Login as</label>
+
+            <select>
+                <option>Student</option>
+                <option>Instructor</option>
+                <option>Admin</option>
+            </select>
+
+            <button type="submit" class="p-button">Login</button>
+
+            <p class="login-note">Students give feedback. Instructors and admins view the dashboard.</p>
+        </form>
+    </div>
+
+</body>
+
+</html>
