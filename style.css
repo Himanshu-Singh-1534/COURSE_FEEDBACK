@@ -1,0 +1,481 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* ---------------common css (used on all pages)-------------- */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-color: #fefae0;
+    --pimary-accent-color: #ffe6a7;
+    --secondary-color:#606c38;
+    --secondary-color-accent:#283618;
+    --paddinginline:20px;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    color: var(--pimary-accent-color);
+    background-color: beige;
+    display: flex;            /* body is a column so the footer can stay at the bottom */
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1{
+    font-size: 2.7rem;
+}
+
+
+h2{
+    font-size: 2rem;
+}
+
+h3{
+    font-size: 1.5rem;
+}
+
+p{
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.2rem;
+    color:#606c38;
+}
+
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+
+ul{
+    list-style: none;
+}
+
+/* utility class */
+
+.container{
+    width: 100%;
+    max-width: 1190px;
+    margin-inline: auto;
+    padding-inline: var(--paddinginline );
+    /* background-color: beige; */
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+}
+
+.p-button{
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-weight: 700;
+    border-radius: 6px;
+    box-shadow: 0 0 2px var(--secondary-color-accent);
+    padding: 12px 24px;
+    transition: 0.2s ease-out;
+    border: none;
+    cursor: pointer;
+}
+
+.p-button:hover{
+    background-color: rgb(59, 76, 29);
+}
+
+
+/* ---------------navigation css (all pages)-------------- */
+
+.main-nav{
+    justify-content: space-between;
+    background-color:#283618ec;
+}
+
+.nav-link ul{
+    margin-right: 50px;
+    justify-content: end;
+    gap: 40px;
+}
+
+.logo img{
+    width: 50px;
+    margin-left: 50px;
+}
+
+.hover-link{
+    color: var(--pimary-accent-color);
+    font-weight: 500;
+    transition: 0.2s ease-out;
+}
+
+.hover-link:hover{
+    color:cornsilk;
+}
+
+
+/* ---------------footer css (all pages)-------------- */
+
+footer{
+    margin-top: auto;   /* pushes the footer to the bottom of the page */
+    padding-block: 20px;
+    background-color: #283618ec;
+}
+
+footer p{
+    font-size: 1rem;
+    color: var(--pimary-accent-color);
+}
+
+.footer-content{
+    justify-content: center;
+}
+
+
+/* ---------------home page css (index.html)-------------- */
+
+/* Header */
+
+header{
+    /* padding: 50px var(--paddinginline) 0; */
+    padding-top: 30px;
+}
+
+.head{
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.header1{
+    max-width: 40vw;
+    margin-top: 10px;
+}
+
+.head-img img{
+    width:600px;
+}
+
+.header1 a{
+    margin-top: 25px;
+}
+
+.header1 h1{
+    color: #6f540f;
+}
+
+/* Feature */
+
+.feature div img{
+    width: 140px;
+    border-radius: 50%;
+    border: 0.5px solid rgb(0, 21, 0);
+}
+
+.feature div h3{
+    color: var(--secondary-color-accent);
+    font-size: 1.25rem;
+}
+
+.feature{
+    margin-top: 50px;
+    margin-bottom: 60px;
+    justify-content: space-between;
+    align-items: stretch;   /* both cards get the same height */
+}
+
+.f1, .f2{
+    width: 48%;
+    border: 0.3px solid black;
+    border-radius: 6px;
+    padding: 6px 12px;
+    gap: 25px;
+}
+
+.f1{
+    background-color: rgb(222, 181, 129);
+}
+
+.f2{
+    background-color: rgb(142, 211, 130);
+}
+
+.f1-element{
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 5px;
+}
+
+.f1-element p{
+    font-size: 1rem;
+    font-weight: 350;
+}
+
+.feature-link{
+    color: var(--secondary-color-accent);
+    font-weight: 600;
+    transition: 0.2s ease-out;
+}
+
+.feature-link:hover{
+    color: var(--secondary-color);
+}
+
+
+/* ---------------feedback page css (feedback.html)-------------- */
+
+.form-container{
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    max-width: 90vw;
+    margin-inline: auto;
+    justify-content: space-around;
+}
+
+.form-container img{
+    width: 40vw;
+}
+
+.right{
+    flex-flow: column;
+    align-items: center;
+    border: 0.5px solid darkolivegreen;
+    gap: 10px;
+    min-height: 96vh;
+    padding-block: 15px;
+    justify-content: space-around;
+    width: 40vw;
+    border-radius: 6px;
+}
+
+.form-heading{
+    color: #283618;
+    padding: 10px 24px;
+}
+
+input, select, option, textarea{
+    width: 90%;
+    border-radius: 6px;
+    height: 30px;
+    border: 0.1px solid rgb(0, 43, 2);
+    padding: 4px 20px;
+}
+
+textarea{
+    height: 180px;
+}
+
+/* label and anonymous checkbox */
+
+.form-label{
+    color: var(--secondary-color-accent);
+    font-weight: 550;
+}
+
+.check-row{
+    width: 90%;
+    gap: 10px;
+}
+
+input[type="checkbox"]{
+    width: auto;
+    height: auto;
+}
+
+
+/* ---------------common page layout css (courses, dashboard, thank you)-------------- */
+
+.page{
+    padding-block: 40px;
+}
+
+.page-title{
+    color: #283618;
+    margin-bottom: 10px;
+}
+
+.page-head{
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.page-head img{
+    width: 140px;
+    border-radius: 50%;
+    border: 0.5px solid rgb(0, 21, 0);
+}
+
+.card-row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+/* ---------------courses page css (courses.html)-------------- */
+
+.card{
+    flex: 1;
+    min-width: 280px;
+    min-height: 230px;   /* same height for every card */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+    background-color: var(--primary-color);
+    border: 0.5px solid darkolivegreen;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.card h3{
+    color: var(--secondary-color-accent);
+}
+
+.card p{
+    font-size: 1rem;
+}
+
+
+/* ---------------dashboard page css (dashboard.html)-------------- */
+
+.section-title{
+    color: #283618;
+    margin-top: 45px;
+    margin-bottom: 15px;
+}
+
+/* summary boxes */
+
+.stat-card{
+    flex: 1;
+    min-width: 180px;
+    text-align: center;
+    background-color: var(--primary-color);
+    border: 0.5px solid darkolivegreen;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.stat-card h2{
+    color: var(--secondary-color-accent);
+}
+
+/* rating bars */
+
+.bar-box{
+    background-color: var(--primary-color);
+    border: 0.5px solid darkolivegreen;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.bar-row{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.bar-label{
+    width: 260px;
+    font-size: 1rem;
+}
+
+.bar{
+    flex: 1;
+    height: 14px;
+    background-color: var(--pimary-accent-color);
+    border-radius: 7px;
+}
+
+.fill{
+    height: 100%;
+    background-color: var(--secondary-color);
+    border-radius: 7px;
+}
+
+/* bar widths (class name = percentage) */
+
+.w76{ width: 76%; }
+.w80{ width: 80%; }
+.w82{ width: 82%; }
+.w84{ width: 84%; }
+.w86{ width: 86%; }
+.w90{ width: 90%; }
+
+/* table */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--primary-color);
+}
+
+th{
+    background-color: var(--secondary-color-accent);
+    color: var(--primary-color);
+    padding: 10px;
+    text-align: left;
+}
+
+td{
+    padding: 10px;
+    color: var(--secondary-color-accent);
+    border-bottom: 0.5px solid darkolivegreen;
+}
+
+
+/* ---------------thank you page css (thankyou.html)-------------- */
+
+.thanks-box{
+    width: 100%;
+    max-width: 600px;
+    margin-inline: auto;
+    text-align: center;
+    background-color: var(--primary-color);
+    border: 0.5px solid darkolivegreen;
+    border-radius: 6px;
+    padding: 40px 20px;
+}
+
+.thanks-box img{
+    width: 140px;
+    border-radius: 50%;
+    border: 0.5px solid rgb(0, 21, 0);
+    margin-bottom: 15px;
+}
+
+.thanks-box p{
+    margin-bottom: 25px;
+}
+
+.thanks-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+/* ---------------login page css (login.html)-------------- */
+
+/* the form box and inputs reuse the feedback page css above */
+
+.login-container img{
+    width: 30vw;
+}
+
+.login-form{
+    min-height: auto;
+    gap: 15px;
+    padding-block: 30px;
+}
+
+.login-note{
+    width: 90%;
+    text-align: center;
+    font-size: 0.9rem;
+}

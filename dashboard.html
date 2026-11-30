@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructor Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="main-nav flex">
+            <a href="index.html" class="logo"><img src="graduation-hat_17780922.png" alt="logo"></a>
+            <div class="nav-link">
+                <ul class="flex">
+                    <li><a href="index.html" class="hover-link">Home</a></li>
+                    <li><a href="courses.html" class="hover-link">Courses</a></li>
+                    <li><a href="feedback.html" class="hover-link">Feedback</a></li>
+                    <li><a href="dashboard.html" class="hover-link">Dashboard</a></li>
+                    <li><a href="login.html" class="hover-link">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container page">
+        <div class="page-head flex">
+            <div>
+                <h1 class="page-title">Instructor Dashboard</h1>
+                <p>A summary of student feedback. (Sample data)</p>
+            </div>
+            <img src="analytics.svg" alt="analytics">
+        </div>
+
+        <!-- Summary boxes -->
+        <div class="card-row">
+            <div class="stat-card"><h2>128</h2><p>Total responses</p></div>
+            <div class="stat-card"><h2>4.2</h2><p>Average rating</p></div>
+            <div class="stat-card"><h2>6</h2><p>Courses reviewed</p></div>
+            <div class="stat-card"><h2>45</h2><p>Anonymous responses</p></div>
+        </div>
+
+        <!-- Average rating bars: the class (w90 = 90%) sets the width of .fill in style.css -->
+        <h2 class="section-title">Average Rating by Course</h2>
+        <div class="bar-box">
+            <div class="bar-row">
+                <p class="bar-label">Web Technologies</p>
+                <div class="bar"><div class="fill w90"></div></div>
+                <p>4.5</p>
+            </div>
+            <div class="bar-row">
+                <p class="bar-label">Data Structures</p>
+                <div class="bar"><div class="fill w84"></div></div>
+                <p>4.2</p>
+            </div>
+            <div class="bar-row">
+                <p class="bar-label">Database Management Systems</p>
+                <div class="bar"><div class="fill w80"></div></div>
+                <p>4.0</p>
+            </div>
+            <div class="bar-row">
+                <p class="bar-label">Operating Systems</p>
+                <div class="bar"><div class="fill w76"></div></div>
+                <p>3.8</p>
+            </div>
+            <div class="bar-row">
+                <p class="bar-label">Computer Networks</p>
+                <div class="bar"><div class="fill w82"></div></div>
+                <p>4.1</p>
+            </div>
+            <div class="bar-row">
+                <p class="bar-label">Software Engineering</p>
+                <div class="bar"><div class="fill w86"></div></div>
+                <p>4.3</p>
+            </div>
+        </div>
+
+        <!-- Recent feedback table -->
+        <h2 class="section-title">Recent Feedback</h2>
+        <table>
+            <thead>
+                <tr><th>Course</th><th>Faculty</th><th>Teaching</th><th>Content</th><th>Overall</th><th>Comment</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Web Technologies</td><td>Dr. A. Sharma</td><td>5</td><td>4</td><td>5</td><td>Very clear examples.</td></tr>
+                <tr><td>Data Structures</td><td>Prof. R. Verma</td><td>4</td><td>4</td><td>4</td><td>Need more practice problems.</td></tr>
+                <tr><td>Operating Systems</td><td>Prof. M. Kaur</td><td>3</td><td>4</td><td>3</td><td>Pace is a bit fast.</td></tr>
+                <tr><td>Computer Networks</td><td>Dr. P. Singh</td><td>4</td><td>5</td><td>4</td><td>Good diagrams.</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content container flex">
+            <p>&copy; 2026 Course Feedback Analytics Portal</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
